@@ -39,8 +39,6 @@ calculations." The Journal of Chemical Physics 152, no. 19 (2020):
 
 Analysis.
 
-- [Chan, Bun, William Dawson, and Takahito Nakajima. "Data Quality in the Fitting of Approximate Models: A Computational Chemistry Perspective." Journal of Chemical Theory and Computation 20, no. 23 (2024): 10468-10476.](https://doi.org/10.1021/acs.jctc.4c01063)
-
 - [William Dawson, Eisuke Kawashima, Laura E. Ratcliff, Muneaki Kamiya, Luigi Genovese, and Takahito Nakajima. "Complexity reduction in density functional theory: Locality in space and energy." The Journal of chemical physics 158, no. 16 (2023): 164114.](https://doi.org/10.1063/5.0142652)
 
 - [Chan, Bun, William Dawson, Takahito Nakajima, and Kimihiko Hirao. "Taking Advantage of a Systematic Energy Non-linearity Error in Density Functional Theory for the Calculation of Electronic Energy Levels." The Journal of Physical Chemistry A (2021).](https://doi.org/10.1021/acs.jpca.1c06723)
