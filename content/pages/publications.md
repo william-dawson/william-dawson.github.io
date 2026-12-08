@@ -5,6 +5,12 @@ Category: Publications
 See my [Google Scholar Profile](https://scholar.google.com/citations?user=WeydmtUAAAAJ&hl=en&oi=sra)
 for a chronological listing of papers.
 
+AI for Science.
+
+- [Dawson, William, Louis Beal, Yoann Curé, Giuseppe Fisicaro, Dorian Rolland, and Luigi Genovese. "lara-hpc: Validation-Driven Agentic Supercomputer Workflows for Atomistic Modeling." PRX Intelligence 1, no. 2 (2026): 025001.](https://doi.org/10.1103/cp6v-t93q)
+
+- [Nomura, Ken-ichi, Kai Ito, Nabankur Dasgupta, Taufeq Mohammed Razakh, Thomas Linker, William Dawson, and Aiichiro Nakano. "Toward Exascale AI for Science: A Scalable AI Skill for Autonomous Microkinetics Discovery." In Proceedings of the ACM AI Leadership Summit 2026, pp. 1-5.](https://aisummit.acm.org/accepted-papers)
+
 Review Articles.
 
 - [Blum, Volker, Ryoji Asahi, Jochen Autschbach, Christoph Bannwarth, Gustav Bihlmayer, Stefan Blügel, Lori A. Burns et al. "Roadmap on methods and software for electronic structure based simulations in chemistry and materials." Electronic Structure (2024)](http://doi.org/10.1088/2516-1075/ad48ec).
@@ -44,6 +50,8 @@ Embedding." Journal of Chemical Theory and Computation 16, no. 5 (2020):
 2952-2964.](https://doi.org/10.1021/acs.jctc.9b01152)
 
 Applications.
+
+- [Dawson, William, Louis Beal, Marco Zaccaria, and Luigi Genovese. "Coupling Quantum Mechanical Modeling and Molecular Dynamics on Heterogeneous Supercomputers for Studying Distal Mutation Effects on Drug Binding in HIV-1." Journal of Chemical Theory and Computation 22, no. 19 (2026): 10165-10179.](https://doi.org/10.1021/acs.jctc.6c01377)
 
 - [Chan, Bun, William Dawson, and Takahito Nakajima. "Sorting drug conformers in enzyme active sites: the XTB way." Physical Chemistry Chemical Physics (2024).](https://doi.org/10.1039/D4CP00930D)
 
