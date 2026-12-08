@@ -9,7 +9,7 @@ AI for Science.
 
 - [Dawson, William, Louis Beal, Yoann Curé, Giuseppe Fisicaro, Dorian Rolland, and Luigi Genovese. "lara-hpc: Validation-Driven Agentic Supercomputer Workflows for Atomistic Modeling." PRX Intelligence 1, no. 2 (2026): 025001.](https://doi.org/10.1103/cp6v-t93q)
 
-- [Nomura, Ken-ichi, Kai Ito, Nabankur Dasgupta, Taufeq Mohammed Razakh, Thomas Linker, William Dawson, and Aiichiro Nakano. "Toward Exascale AI for Science: A Scalable AI Skill for Autonomous Microkinetics Discovery." In Proceedings of the ACM AI Leadership Summit 2026, pp. 1-5.](https://aisummit.acm.org/accepted-papers)
+- [Nomura, Ken-ichi, Kai Ito, Nabankur Dasgupta, Taufeq Mohammed Razakh, Thomas Linker, William Dawson, and Aiichiro Nakano. "Toward Exascale AI for Science: A Scalable AI Skill for Autonomous Microkinetics Discovery." In Proceedings of the ACM AI Leadership Summit 2026, pp. 1-5.](https://doi.org/10.1145/3806096.384481)
 
 Review Articles.
 
