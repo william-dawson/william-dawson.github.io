@@ -11,6 +11,8 @@ AI for Science.
 
 - [Nomura, Ken-ichi, Kai Ito, Nabankur Dasgupta, Taufeq Mohammed Razakh, Thomas Linker, William Dawson, and Aiichiro Nakano. "Toward Exascale AI for Science: A Scalable AI Skill for Autonomous Microkinetics Discovery." In Proceedings of the ACM AI Leadership Summit 2026, pp. 1-5.](https://doi.org/10.1145/3806096.384481)
 
+- [Chan, Bun, William Dawson, and Takahito Nakajima. "Data Quality in the Fitting of Approximate Models: A Computational Chemistry Perspective." Journal of Chemical Theory and Computation 20, no. 23 (2024): 10468-10476.](https://doi.org/10.1021/acs.jctc.4c01063)
+
 Review Articles.
 
 - [Blum, Volker, Ryoji Asahi, Jochen Autschbach, Christoph Bannwarth, Gustav Bihlmayer, Stefan Blügel, Lori A. Burns et al. "Roadmap on methods and software for electronic structure based simulations in chemistry and materials." Electronic Structure (2024)](http://doi.org/10.1088/2516-1075/ad48ec).
