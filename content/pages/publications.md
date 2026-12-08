@@ -51,9 +51,9 @@ Embedding." Journal of Chemical Theory and Computation 16, no. 5 (2020):
 
 Applications.
 
-- [Chan, Bun, Tomohiro Atarashi, Kiko Ito, Shiki Mizuochi, Masafumi Yamashiro, William Dawson, and Takahito Nakajima. "XTB Nano-Reactor for Essential Organic Reactions." Journal of Computational Chemistry 46, no. 31 (2025): e70269.](https://doi.org/10.1002/jcc.70269)
-
 - [Dawson, William, Louis Beal, Marco Zaccaria, and Luigi Genovese. "Coupling Quantum Mechanical Modeling and Molecular Dynamics on Heterogeneous Supercomputers for Studying Distal Mutation Effects on Drug Binding in HIV-1." Journal of Chemical Theory and Computation 22, no. 19 (2026): 10165-10179.](https://doi.org/10.1021/acs.jctc.6c01377)
+
+- [Chan, Bun, Tomohiro Atarashi, Kiko Ito, Shiki Mizuochi, Masafumi Yamashiro, William Dawson, and Takahito Nakajima. "XTB Nano-Reactor for Essential Organic Reactions." Journal of Computational Chemistry 46, no. 31 (2025): e70269.](https://doi.org/10.1002/jcc.70269)
 
 - [Chan, Bun, William Dawson, and Takahito Nakajima. "Sorting drug conformers in enzyme active sites: the XTB way." Physical Chemistry Chemical Physics (2024).](https://doi.org/10.1039/D4CP00930D)
 
